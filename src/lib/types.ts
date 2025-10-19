@@ -3,6 +3,6 @@ export type Transaction = {
   date: string;
   description: string;
   amount: number;
-  currency: 'AGT-1' | 'AGT-2' | 'BTCAGT' | 'AYT';
+  currency: 'AGT-1' | 'AGT-2' | 'BTCGT' | 'BTCYT';
   status: 'Completed' | 'Pending' | 'Failed';
 };

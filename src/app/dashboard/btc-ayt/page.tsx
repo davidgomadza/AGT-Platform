@@ -41,7 +41,7 @@ export default function BtcAytSalePage() {
   function onSubmit(values: z.infer<typeof purchaseFormSchema>) {
     toast({
       title: "Purchase Inquiry Submitted",
-      description: `Thank you, ${values.fullName}. We will contact you about your AYT inquiry.`,
+      description: `Thank you, ${values.fullName}. We will contact you about your BTCYT inquiry.`,
     });
     form.reset();
   }
@@ -52,12 +52,12 @@ export default function BtcAytSalePage() {
         <div className="flex items-center gap-4">
           <Bitcoin className="w-10 h-10 text-primary" />
           <div>
-            <h1 className="text-3xl font-bold">Bitcoin AYT (AYT) Sale</h1>
+            <h1 className="text-3xl font-bold">Bitcoinayt (BTCYT) Sale</h1>
             <p className="text-muted-foreground">The Next Generation Asset.</p>
           </div>
         </div>
         <p>
-          Bitcoin AYT (AYT) is our premium, next-generation digital asset. It combines the principles of AGT with advanced yield protocols, offering holders unique benefits and rewards within our expanding technological landscape.
+          Bitcoinayt (BTCYT) is our premium, next-generation digital asset. It combines the principles of AGT with advanced yield protocols, offering holders unique benefits and rewards within our expanding technological landscape.
         </p>
         <h3 className="text-xl font-semibold">Key Features:</h3>
         <ul className="list-disc list-inside space-y-2 text-muted-foreground">
@@ -67,14 +67,14 @@ export default function BtcAytSalePage() {
           <li>Highest tier of revenue sharing from platform profits.</li>
         </ul>
         <p className="font-semibold">
-          AYT is available to accredited investors and strategic partners. To express interest, please complete the form. Our investor relations team will be in touch.
+          BTCYT is available to accredited investors and strategic partners. To express interest, please complete the form. Our investor relations team will be in touch.
         </p>
       </div>
 
       <Card>
         <CardHeader>
-          <CardTitle>AYT Purchase Inquiry</CardTitle>
-          <CardDescription>Express your interest in acquiring AYT.</CardDescription>
+          <CardTitle>BTCYT Purchase Inquiry</CardTitle>
+          <CardDescription>Express your interest in acquiring BTCYT.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>

@@ -49,9 +49,9 @@ export const transactions: Transaction[] = [
   {
     id: 'txn_6',
     date: '2024-07-18',
-    description: 'Purchase of BTCAGT',
+    description: 'Purchase of BTCGT',
     amount: -1000,
-    currency: 'BTCAGT',
+    currency: 'BTCGT',
     status: 'Pending',
   },
   {

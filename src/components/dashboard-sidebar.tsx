@@ -28,8 +28,8 @@ const navItems = [
   { href: '/dashboard/transfer', icon: ArrowRightLeft, label: 'Coin Transfer' },
   { href: '/dashboard/activation', icon: Sparkles, label: 'Body Activation' },
   { href: '/dashboard/purchase', icon: ShoppingCart, label: 'Purchase Options' },
-  { href: '/dashboard/btc-agt', icon: Bitcoin, label: 'Bitcoin AGT Sale' },
-  { href: '/dashboard/btc-ayt', icon: Bitcoin, label: 'Bitcoin AYT Sale' },
+  { href: '/dashboard/btc-agt', icon: Bitcoin, label: 'Bitcoin AGT (BTCGT) Sale' },
+  { href: '/dashboard/btc-ayt', icon: Bitcoin, label: 'Bitcoinayt (BTCYT) Sale' },
 ]
 
 export function DashboardSidebar() {

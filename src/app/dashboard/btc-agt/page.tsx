@@ -52,12 +52,12 @@ export default function BtcAgtSalePage() {
         <div className="flex items-center gap-4">
           <Bitcoin className="w-10 h-10 text-primary" />
           <div>
-            <h1 className="text-3xl font-bold">Bitcoin AGT (BTCAGT) Sale</h1>
+            <h1 className="text-3xl font-bold">Bitcoin AGT (BTCGT) Sale</h1>
             <p className="text-muted-foreground">A unique investment opportunity.</p>
           </div>
         </div>
         <p>
-          Bitcoin AGT (BTCAGT) is a special token that bridges the AGT ecosystem with the power and stability of the Bitcoin network. It represents a share in the future profits of the entire AGT Platform, offering a unique investment vehicle for those who believe in our long-term vision.
+          Bitcoin AGT (BTCGT) is a special token that bridges the AGT ecosystem with the power and stability of the Bitcoin network. It represents a share in the future profits of the entire AGT Platform, offering a unique investment vehicle for those who believe in our long-term vision.
         </p>
         <h3 className="text-xl font-semibold">Key Features:</h3>
         <ul className="list-disc list-inside space-y-2 text-muted-foreground">
@@ -67,14 +67,14 @@ export default function BtcAgtSalePage() {
           <li>Can be traded on select decentralized exchanges.</li>
         </ul>
         <p className="font-semibold">
-          To purchase BTCAGT, please fill out the inquiry form. Our team will contact you with payment instructions and to finalize the transaction.
+          To purchase BTCGT, please fill out the inquiry form. Our team will contact you with payment instructions and to finalize the transaction.
         </p>
       </div>
 
       <Card>
         <CardHeader>
           <CardTitle>Purchase Inquiry Form</CardTitle>
-          <CardDescription>Start the process of acquiring BTCAGT.</CardDescription>
+          <CardDescription>Start the process of acquiring BTCGT.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>
